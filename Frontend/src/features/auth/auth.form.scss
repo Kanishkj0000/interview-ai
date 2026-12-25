@@ -41,4 +41,14 @@ main{
         color: #e1034d;
         text-decoration: none;
     }
+
+    .auth-error {
+        margin: 0;
+        padding: 0.65rem 0.9rem;
+        border-radius: 0.5rem;
+        background-color: rgba(255, 92, 92, 0.14);
+        border: 1px solid rgba(255, 92, 92, 0.35);
+        color: #ff9b9b;
+        font-size: 0.85rem;
+    }
 }
